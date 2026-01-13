@@ -1,0 +1,18 @@
+{
+  "sections": {
+    "hero": {
+      "type": "custom-hero"
+    },
+    "calc": {
+      "type": "tint-calculator"
+    },
+    "grid": {
+      "type": "product-grid"
+    }
+  },
+  "order": [
+    "hero",
+    "calc",
+    "grid"
+  ]
+}

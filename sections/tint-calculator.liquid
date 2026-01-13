@@ -1,0 +1,30 @@
+
+<div class="calculator">
+  <label>Breedte</label>
+  <select id="width">
+    <option value="52">52 cm</option>
+    <option value="100">100 cm</option>
+  </select>
+
+  <label>Lengte (meter)</label>
+  <input type="number" id="length" min="1" value="1"/>
+
+  <p>Totaal prijs: <span id="price">€0</span></p>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", ()=>{
+  const width=document.getElementById("width");
+  const length=document.getElementById("length");
+  const price=document.getElementById("price");
+  function calc(){
+    let w=width.value;
+    let l=length.value;
+    let p=w==52?12.99:19.99;
+    price.textContent="€"+(p*l).toFixed(2);
+  }
+  width.onchange=calc;
+  length.oninput=calc;
+  calc();
+});
+</script>
